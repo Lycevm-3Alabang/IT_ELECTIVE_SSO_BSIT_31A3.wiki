@@ -1,23 +1,25 @@
 **SSO Gateway**
 **The SSO Gateway is responsible for:**
 
-> Validating user credentials and active account status (IsActive).
-> Managing user identity and system-wide account provisioning.
-> Validating requested client URLs (returnUrl) against registered tenant applications.
-> Retrieving user groups and application-specific access/power levels.
-> Generating and signing the JWT (with a defined 9-hour lifetime).
-> Logging authentication events in system audit logs.
-> Redirecting the authenticated user back to the requesting client application.
+* > Validating user credentials and active account status (IsActive).
+* > Managing user identity and system-wide account provisioning.
+* > Validating requested client URLs (returnUrl) against registered tenant applications.
+* > Retrieving user groups and application-specific access/power levels.
+* > Generating and signing the JWT (with a defined 9-hour lifetime).
+* > Logging authentication events in system audit logs.
+* > Redirecting the authenticated user back to the requesting client application.
+
+***
 
 **Client Application**
 **The client application is responsible for:**
 
-> Redirecting unauthenticated users to the SSO Gateway with their callback URL.
-> Receiving the JWT via query parameters after authentication.
-> Validating the JWT's cryptographic signature using the shared secret/public key.
-> Checking token expiration (exp claim) to reject expired tokens.
-> Extracting claims (email, groups, power levels) to authorize local features.
-> Creating and maintaining an authenticated local session for the user.
+* > Redirecting unauthenticated users to the SSO Gateway with their callback URL.
+* > Receiving the JWT via query parameters after authentication.
+* > Validating the JWT's cryptographic signature using the shared secret/public key.
+* > Checking token expiration (exp claim) to reject expired tokens.
+* > Extracting claims (email, groups, power levels) to authorize local features.
+* > Creating and maintaining an authenticated local session for the user.
 
 ```mermaid
 graph TD
