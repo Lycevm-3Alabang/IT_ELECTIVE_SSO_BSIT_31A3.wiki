@@ -1,4 +1,4 @@
-**INTRODUCTION**
+**ISSO Overview**
 
 The IT ELECTIVE - SSO is a centralized Single Sign-On (SSO) Gateway designed to provide a unified authentication mechanism for external client applications. The system allows users to authenticate through a central SSO Gateway rather than maintaining separate authentication processes for each client application.
 
